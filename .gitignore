@@ -1,0 +1,43 @@
+# Datos — nunca subir datos crudos ni procesados
+data/raw/*
+data/processed/*
+data/external/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+
+# Modelos serializados grandes
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno
+.env
+!.env.example
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/settings.json
+.idea/
