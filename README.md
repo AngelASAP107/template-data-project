@@ -74,4 +74,4 @@ python src/data/load.py
 **Angel Rodriguez**
 Tecnólogo en Sistemas de Información — Universidad del Valle
 Estudiante de Ingeniería de Sistemas — USC Cali
-[GitHub](https://github.com/AngelASAP107) · [LinkedIn](https://linkedin.com/in/tu-perfil)
+[GitHub](https://github.com/AngelASAP107) · [LinkedIn](https://www.linkedin.com/in/angelrdrgz-dev/)
